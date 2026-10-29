@@ -12,7 +12,10 @@
     localsend
     rclone
     rclone-ui
+    lazydocker
     imagemagick
+    render-cli
+    railway
 
     # Finder
     fzf
