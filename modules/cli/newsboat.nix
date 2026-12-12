@@ -51,13 +51,6 @@
         tags = [
           "AI"
         ];
-        title = "OpenAI Engineering";
-        url = "https://openai.com/news/engineering/rss.xml";
-      }
-      {
-        tags = [
-          "AI"
-        ];
         title = "Anthropic News";
         url = "https://raw.githubusercontent.com/Olshansk/rss-feeds/main/feeds/feed_anthropic_news.xml";
       }
@@ -107,6 +100,18 @@
         title = "The Hacker News";
         url = "https://feeds.feedburner.com/TheHackersNews";
       }
+      {
+        title = "BBC News";
+        url = "https://feeds.bbci.co.uk/news/rss.xml";
+      }
+      {
+        title = "BBC News World";
+        url = "https://feeds.bbci.co.uk/news/world/rss.xml";
+      }
+      # {
+      #   title = "Phoronix";
+      #   url = "https://www.phoronix.com/rss.php";
+      # }
     ];
   };
 }

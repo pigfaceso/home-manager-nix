@@ -1,5 +1,6 @@
 { config, pkgs, ... }:
-{ 
+
+{
   home.username = "wonwow";
   home.homeDirectory = "/home/wonwow";
   home.stateVersion = "26.05";
@@ -74,8 +75,8 @@
     # ./modules/desktop/vesktop.nix
     # ./modules/desktop/vicinae.nix
     # ./modules/desktop/alacritty.nix
-    ./modules/desktop/vlc.nix
-    ./modules/desktop/obs-studio.nix
+    # ./modules/desktop/vlc.nix
+    # ./modules/desktop/obs-studio.nix
     # ./modules/desktop/onlyoffice.nix
 
     # Services
@@ -84,10 +85,11 @@
 
     # Development
     ./modules/development/npm.nix
+    ./modules/development/pnpm.nix
     ./modules/development/bun.nix
     ./modules/development/python.nix
     ./modules/development/laravel.nix
-    # ./modules/development/go.nix
+    ./modules/development/go.nix
     # ./modules/development/rust.nix
     # ./modules/development/ruby.nix
   ];

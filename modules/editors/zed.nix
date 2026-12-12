@@ -7,7 +7,7 @@
       "material-icon-theme"
     ];
     userSettings = {
-      disable_ai = true;
+      disable_ai = false;
       buffer_font_size = 16;
       ui_font_size = 16;
       buffer_font_fallbacks = ["Nerd Font"];

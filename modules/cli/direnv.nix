@@ -1,5 +1,8 @@
 { ... }:
 
 {
-  programs.direnv.enable = true;
+  programs.direnv = {
+    enable = true;
+    enableBashShellIntegration = true;
+  };
 }

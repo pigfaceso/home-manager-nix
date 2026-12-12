@@ -4,6 +4,7 @@
   home.packages = with pkgs; [
 
     # Utils
+    starship
     bat
     tmux
     direnv
@@ -11,11 +12,12 @@
     tree-sitter
     localsend
     rclone
-    rclone-ui
+    # rclone-ui
     lazydocker
     imagemagick
     render-cli
     railway
+    kubectl
 
     # Finder
     fzf
@@ -37,7 +39,9 @@
 
     # Git
     github-cli
+    gh-dash
     forgejo-cli
+    gitlab
     lazygit
     delta
 
@@ -48,12 +52,15 @@
     alacritty-graphics
 
     # Image Preview
-    ueberzugpp
+    # ueberzugpp
     imv
 
     # Sound/Audio
     kew
     vlc
+    
+    # telegram
+    telegram-desktop
 
     # Learn
     bootdev-cli
