@@ -46,10 +46,10 @@
     delta
 
     # Termianal Emulator
-    # alacritty
+    alacritty
+    # alacritty-graphics
     # ghostty
     foot
-    alacritty-graphics
 
     # Image Preview
     # ueberzugpp
