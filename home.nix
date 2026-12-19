@@ -71,13 +71,16 @@
     ./modules/editors/zed.nix
 
     # Desktop
+    ./modules/desktop/vlc.nix
+    ./modules/desktop/obs-studio.nix
+    ./modules/desktop/onlyoffice.nix
+    ./modules/desktop/telegram.nix
+    ./modules/desktop/localsend.nix
+    ./modules/desktop/vesktop.nix
+    # ./modules/desktop/gimp.nix
     # ./modules/desktop/ghostty.nix
-    # ./modules/desktop/vesktop.nix
-    # ./modules/desktop/vicinae.nix
     # ./modules/desktop/alacritty.nix
-    # ./modules/desktop/vlc.nix
-    # ./modules/desktop/obs-studio.nix
-    # ./modules/desktop/onlyoffice.nix
+    # ./modules/desktop/vicinae.nix
 
     # Services
     # ./modules/services/blanket.nix
@@ -90,7 +93,7 @@
     ./modules/development/python.nix
     ./modules/development/laravel.nix
     ./modules/development/go.nix
-    # ./modules/development/rust.nix
+    ./modules/development/rust.nix
     # ./modules/development/ruby.nix
   ];
 }

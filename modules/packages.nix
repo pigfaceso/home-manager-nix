@@ -10,7 +10,6 @@
     direnv
     zoxide
     tree-sitter
-    localsend
     rclone
     # rclone-ui
     lazydocker
@@ -52,16 +51,11 @@
     foot
 
     # Image Preview
-    # ueberzugpp
     imv
 
     # Sound/Audio
     kew
-    vlc
     
-    # telegram
-    telegram-desktop
-
     # Learn
     bootdev-cli
   ];
